@@ -1,0 +1,6 @@
+{'date': '23-12-2026', 'previous': 13000, 'current': 15000, 'units': 2000, 'bill': 14000, 'status': 'High Consumption'}
+{'date': '14-12-2026', 'previous': 14300, 'current': 14344, 'units': 44, 'bill': 132, 'status': 'Normal Consumption'}
+{'date': '24-12-2026', 'previous': 14000, 'current': 16000, 'units': 2000, 'bill': 14000, 'status': 'High Consumption'}
+{'date': '11-11-2026', 'previous': 15000, 'current': 16000, 'units': 1000, 'bill': 7000, 'status': 'High Consumption'}
+{'date': '15-11-2026', 'previous': 14000, 'current': 17000, 'units': 3000, 'bill': 21000, 'status': 'High Consumption'}
+{'date': '25-12-2026', 'previous': 16000, 'current': 170000, 'units': 154000, 'bill': 1078000, 'status': 'High Consumption'}
